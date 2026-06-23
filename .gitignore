@@ -1,0 +1,4 @@
+venv/
+carsweb.db
+__pycache__/
+*.pyc
